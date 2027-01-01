@@ -1,0 +1,25 @@
+@font-face { font-family: Anek; src: url(anek.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
+:root { color-scheme: light dark; --paper: #fdfbff; --ink: #1b1233; --soft: #5d5474; --line: #e2d9ef; --link: #b8380a; }
+@media (prefers-color-scheme: dark) { :root { --paper: #120c1f; --ink: #f2edfb; --soft: #b6abd0; --line: #35284d; --link: #ff8a63; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 Anek, system-ui, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+.home main, .home header, .home footer { max-width: 62rem; }
+header { padding-top: 1.5rem; }
+header a { display: inline-flex; align-items: center; gap: .8rem; color: inherit; font-weight: 800; font-size: 1.35rem; text-decoration: none; }
+header img { width: 44px; height: 44px; border-radius: 12px; }
+h1 { font-size: clamp(2.2rem, 7vw, 4rem); font-weight: 800; line-height: 1.08; margin: 2.5rem 0 .6rem; text-wrap: balance; }
+body:not(.home) h1 { font-size: clamp(2rem, 6vw, 2.6rem); }
+h2 { font-size: 1.5rem; font-weight: 700; line-height: 1.25; margin: 2.4rem 0 .4rem; text-wrap: balance; }
+p, ul { margin: .5rem 0 1rem; max-width: 42rem; } ul { padding-left: 1.3rem; } li { margin: .3rem 0; } li::marker { color: #ff6a3d; }
+a { color: var(--link); text-underline-offset: 3px; } a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+.lead { font-size: 1.25rem; line-height: 1.5; color: var(--soft); }
+.soon { display: inline-block; margin: .6rem 0 2rem; padding: .45rem 1.1rem; border-radius: 99px; background: #ffc145; color: #1b1233; font-weight: 700; }
+main img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.wide { width: 100%; border-radius: 20px; }
+section { display: grid; grid-template-columns: 2fr 3fr; gap: 3rem; align-items: center; margin-top: 4rem; }
+section h2 { margin-top: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; } .pair img { border-radius: 20px; }
+@media (max-width: 44rem) { section { grid-template-columns: 1fr; gap: 1.2rem; margin-top: 2.5rem; } .wide { border-radius: 12px; } .pair img { border-radius: 14px; } }
+.soft { color: var(--soft); }
+footer { padding-top: 1.2rem; padding-bottom: 2.5rem; color: var(--soft); font-size: 1rem; } footer::before { content: ""; display: block; border-top: 1px solid var(--line); margin: 3rem 0 1.2rem; }
